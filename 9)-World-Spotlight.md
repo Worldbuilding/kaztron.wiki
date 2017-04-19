@@ -12,7 +12,7 @@ This command will choose a random candidate from the [world spotlight spreadshee
 
 **Usable By:** Moderator Only
 
-# 9.1 Choose Spotlight Candidate
+# 9.2 Show Current Candidate
 
 This command will show the currently chosen candidate.
 
@@ -26,7 +26,7 @@ This command will show the currently chosen candidate.
 
 **Usable By:** Moderator Only
 
-# 9.1 Choose Spotlight Candidate
+# 9.3 Showcase Chosen Candidate
 
 This command will post a message to #world-spotlight pinging the chosen candidate to start their showcase, as well as showing information about the chosen worldbuilding project.
 
