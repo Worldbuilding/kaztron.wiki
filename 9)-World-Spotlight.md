@@ -39,3 +39,17 @@ This command will post a message to #world-spotlight pinging the chosen candidat
 **Channels:** Any
 
 **Usable By:** Moderator Only
+
+# 9.4 Join Spotlight Audience
+
+This command will give a special role to those who use it so they can be notified about the ongoing spotlight events. If the command is invoked again it will take away the role.
+
+**Command:** spotlight
+
+**Modifier:** join
+
+**Usage:** Standard, followed by modifier
+
+**Channels:** Any
+
+**Usable By:** Any
