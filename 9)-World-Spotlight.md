@@ -1,4 +1,4 @@
-# 9.1 Choose Spotlight Candidate
+# 9.1 Roll Spotlight Candidate
 
 This command will choose a random candidate from the [world spotlight spreadsheet](https://docs.google.com/spreadsheets/d/1LjQaWJlFHwG1KSWqVq6T2U9OWqnLrkhcU9TIosU7-cc/edit#gid=0) and submit it to moderators for review.
 
@@ -53,3 +53,17 @@ This command will give a special role to those who use it so they can be notifie
 **Channels:** Any
 
 **Usable By:** Any
+
+# 9.1 Choose Spotlight Candidate
+
+This command will choose a specific candidate from the [world spotlight spreadsheet](https://docs.google.com/spreadsheets/d/1LjQaWJlFHwG1KSWqVq6T2U9OWqnLrkhcU9TIosU7-cc/edit#gid=0) and submit it to moderators for review, it uses the row number in the spreadsheet.
+
+**Command:** spotlight
+
+**Modifier:** choose [num]
+
+**Usage:** Replace [num] with the row number of the caditate, without the brackets.
+
+**Channels:** Any
+
+**Usable By:** Moderator Only
