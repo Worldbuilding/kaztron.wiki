@@ -1,5 +1,7 @@
 # Introduction
 
+**THIS PAGE IS NOT FULLY UPDATED FOR v1.1.6**
+
 String filter command family is intended to be used as a moderating tool to watch the server for the use of certain strings. Moderators are able to add strings to two seperate lists for auto-delete and auto-warn. The bot will delete any message that contains sub-strings that match with the auto-delete list, and post a log message to #bot_output, while it will only post a warning to #mods (or #bot_output depending on choice) if the sub-strings match with the auto-warn list.
 
 This command also has four different methods for matching strings, as shown below;
