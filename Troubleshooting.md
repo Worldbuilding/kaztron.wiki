@@ -4,7 +4,7 @@ If KazTron is not responding to your commands please do the following step by st
 
 **If the bot is online:**
 
- A. Use the test command to test if the bot is not responding to a specific command or all commands.
+ A. Use the info command to test if the bot is not responding to a specific command or all commands.
 
  B. Request another moderator to test the same commands.
 
