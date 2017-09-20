@@ -49,23 +49,23 @@ This command will add the desired string to the auto-warn filter.
 
 # 6.3 Delete From Auto-Delete Filter
 
-This command will delete the desired string from the auto-delete filter.
+This command will delete the desired string from the auto-delete filter. First see the list of filtered words with `.filter list delete` and note the list number of the string you want to remove.
 
 **Command:** filter
 
 **Modifier:** rd
 
-**Usage:** Standard, followed by modifier and desired string.
+**Usage:** Standard, followed by modifier and desired string's list number.
 
 **Channels:** Any
 
 **Usable By:** Moderator only.
 
-**Example:** To delete the string _foo_ from the auto-delete list, send the message `.filter rd foo` to any channel.
+**Example:** To delete the string _foo_ from the auto-delete list, note the list number in `.filter list delete` and send the message `.filter rd [list_number]` to any channel.
 
 # 6.4 Delete From Auto-Warn Filter
 
-This command will delete the desired string from the auto-warn filter.
+This command will delete the desired string from the auto-warn filter. First see the list of filtered words with `.filter list warn` and note the list number of the string you want to remove.
 
 **Command:** filter
 
@@ -77,15 +77,16 @@ This command will delete the desired string from the auto-warn filter.
 
 **Usable By:** Moderator only.
 
-**Example:** To delete the string _foo_ from the auto-warn list, send the message `.filter rw foo` to any channel.
+**Example:** To delete the string _foo_ from the auto-warn list, note the list number in `.filter list warn` and send the message `.filter rw [list_number]` to any channel.
 
-# 6.3 List Filters
 
-This command will show which strings are currently filtered by the bot.
+# 6.3 List Delete Filter
+
+This command will show which strings are currently filtered for deletion by the bot.
 
 **Command:** filter
 
-**Modifier:** l
+**Modifier:** list delete
 
 **Usage:** Standard, followed by modifier.
 
@@ -93,4 +94,21 @@ This command will show which strings are currently filtered by the bot.
 
 **Usable By:** Moderator only.
 
-**Example:** To list the currently filtered strings send `.filter l` to any channel.
+**Example:** To list the currently filtered strings for deletion send `.filter list delete` to any channel.
+
+
+# 6.4 List Warn Filter
+
+This command will show which strings are currently filtered for warning by the bot.
+
+**Command:** filter
+
+**Modifier:** list warn
+
+**Usage:** Standard, followed by modifier.
+
+**Channels:** Any
+
+**Usable By:** Moderator only.
+
+**Example:** To list the currently filtered strings for warning send `.filter list warn` to any channel.
