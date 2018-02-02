@@ -2,6 +2,8 @@
 
 The Word filter module is intended to be used as a moderating tool to watch the server for the use of certain words, expressions or other strings. The bot has two separate lists of strings to filter: for the `delete` list, the bot will auto-delete any messages matching words or expressions in the list and notify moderators in #bot_output or #mods (can be changed with a command), while for the `warn` list, the bot will simply notify moderators in #bot_output or #mods but not take action on the message.
 
+Filters are always case insensitive.
+
 The special character `%` will match a word boundary (any non-letter character - this means punctuation is considered, so don't worry about that!). Consequently, each word/expression in the list can be matched in four different ways:
 
 * `foo` : Matches any sub-string `foo`, even if inside a word; for example, the words `foobar`, `zoboomafoo`, and `afoot` inside a message will all be caught.
@@ -13,7 +15,79 @@ You can also refer to the table below to see examples of which method will catch
 
 ![](http://i.imgur.com/d4soa1X.png)
 
-# 6.1 Add to Auto-Delete Filter
+# Version 1.3 and later
+
+For all these commands, you usually need to specify the filter type, either `del` (the auto-delete filter list) or `warn` (the warn-only filter list). You can also use the shorthand `w` or `d`.
+
+## 6.1 list (shorthand: l)
+
+Lists the current filters.
+
+If `filter_type` is not given, lists all filters; otherwise, lists the specified filter.
+
+**Usage**:
+* `.filter list [filter_type]`
+* `.filter l [filter_type]`
+
+**Arguments**:
+* `filter_type`: Optional. One of `warn`, `del`, `w`, `d`
+
+**Users:** Moderators only
+
+**Channels:** Any
+
+**Examples:**
+* `.filter list` - Shows both auto-warn and auto-delete lists.
+* `.filter list warn` - Shows warn filter list.
+* `.filter list del` - Shows auto-delete filter list.
+* `.filter l w` - Shows warn filter list (shorthand).
+
+## 6.2 add (shorthand: a)
+
+Add a new filter word/expression.
+
+**Usage**:
+* `.filter add [filter_type] [word]`
+* `.filter a [filter_type] [word]`
+
+**Arguments**:
+* `filter_type`: One of `warn`, `del`, `w`, `d`
+* `word`: The word or expression to filter. **If it has spaces, use quotation marks.** Use `%` at the beginning/end of the word to match word boundaries (otherwise substring matching is used).
+
+**Users:** Moderators only
+
+**Channels:** Any
+
+**Examples:**
+* `.filter add warn %word%` - Adds "word" (as an exact word match) to the auto-warning list.
+* `.filter add del "%pink flamingo%"` - Add "pink flamingo" (exact expression) to the auto-delete list.
+* `.filter a w %talk` - Shorthand. Add "%talk" to the warning list - this will match any words that start with "talk".
+
+## 6.2 rem (shorthand: r)
+
+Remove a new filter word/expression.
+
+**Usage**:
+* `.filter rem [filter_type] [index]`
+* `.filter remove [filter_type] [index]`
+* `.filter r [filter_type] [index]`
+
+**Arguments**:
+* `filter_type`: One of `warn`, `del`, `w`, `d`
+* `index`: The index number of the filter to remove. You can get this index number using the `list` command.
+
+**Users:** Moderators only
+
+**Channels:** Any
+
+**Examples:**
+* `.filter rem del 5` - Removes the 5th rule in the auto-delete filter.
+* `.filter r w 3` - Shorthand. Removes the 3rd rule in the warning-only filter.
+
+
+# Versions before 1.3
+
+## 6.1 Add to Auto-Delete Filter
 
 This command will add the desired string to the auto-delete filter.
 
@@ -29,7 +103,7 @@ This command will add the desired string to the auto-delete filter.
 
 **Example:** To add the string _foo_ to the auto-delete list, send the message `.filter ad foo` to any channel.
 
-# 6.2 Add to Auto-Warn Filter
+## 6.2 Add to Auto-Warn Filter
 
 This command will add the desired string to the auto-warn filter.
 
@@ -45,7 +119,7 @@ This command will add the desired string to the auto-warn filter.
 
 **Example:** To add the string _foo_ to the auto-warn list, send the message `.filter aw foo` to any channel.
 
-# 6.3 Delete From Auto-Delete Filter
+## 6.3 Delete From Auto-Delete Filter
 
 This command will delete the desired string from the auto-delete filter. First see the list of filtered words with `.filter list delete` and note the list number of the string you want to remove.
 
@@ -61,7 +135,7 @@ This command will delete the desired string from the auto-delete filter. First s
 
 **Example:** To delete the string _foo_ from the auto-delete list, note the list number in `.filter list delete` and send the message `.filter rd [list_number]` to any channel.
 
-# 6.4 Delete From Auto-Warn Filter
+## 6.4 Delete From Auto-Warn Filter
 
 This command will delete the desired string from the auto-warn filter. First see the list of filtered words with `.filter list warn` and note the list number of the string you want to remove.
 
@@ -78,7 +152,7 @@ This command will delete the desired string from the auto-warn filter. First see
 **Example:** To delete the string _foo_ from the auto-warn list, note the list number in `.filter list warn` and send the message `.filter rw [list_number]` to any channel.
 
 
-# 6.3 List Delete Filter
+## 6.3 List Delete Filter
 
 This command will show which strings are currently filtered for deletion by the bot.
 
@@ -95,7 +169,7 @@ This command will show which strings are currently filtered for deletion by the 
 **Example:** To list the currently filtered strings for deletion send `.filter list delete` to any channel.
 
 
-# 6.4 List Warn Filter
+## 6.4 List Warn Filter
 
 This command will show which strings are currently filtered for warning by the bot.
 
