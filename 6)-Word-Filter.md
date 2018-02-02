@@ -1,15 +1,15 @@
 # Introduction
 
-String filter command family is intended to be used as a moderating tool to watch the server for the use of certain strings. Moderators are able to add strings to two seperate lists for auto-delete and auto-warn. The bot will delete any message that contains sub-strings that match with the auto-delete list, and post a log message to #bot_output, while it will only post a warning to #mods (or #bot_output depending on choice) if the sub-strings match with the auto-warn list.
+The Word filter module is intended to be used as a moderating tool to watch the server for the use of certain words, expressions or other strings. The bot has two separate lists of strings to filter: for the `delete` list, the bot will auto-delete any messages matching words or expressions in the list and notify moderators in #bot_output or #mods (can be changed with a command), while for the `warn` list, the bot will simply notify moderators in #bot_output or #mods but not take action on the message.
 
-This command also has four different methods for matching strings, as shown below;
+The special character `%` will match a word boundary (any non-letter character - this means punctuation is considered, so don't worry about that!). Consequently, each word/expression in the list can be matched in four different ways:
 
-* **foo** : This method will catch any message which contains the sub-string "foo"
-* **%foo** : This method will catch any message which contains any sub-string that _starts_ with "foo"
-* **foo%** : This method will catch any message which contains any sub-string that _ends_ with "foo"
-* **%foo%** : This method will catch any message which contains any sub-strings that matches exactly with "foo"
+* `foo` : Matches any sub-string `foo`, even if inside a word; for example, the words `foobar`, `zoboomafoo`, and `afoot` inside a message will all be caught.
+* `%foo` : Matches any word that *starts* with `foo`. For example, `fooing` will match, but `zoboomafoo` will *not* match.
+* `foo%` : Matches any word that *ends* with `foo`. For example, `zoboomafoo` will match, but `foobar` will *not*.
+* `%foo%` : Matches whole words only.
 
-You can refer to the table below to see examples of which method will catch which sub-strings.
+You can also refer to the table below to see examples of which method will catch which sub-strings.
 
 ![](http://i.imgur.com/d4soa1X.png)
 
