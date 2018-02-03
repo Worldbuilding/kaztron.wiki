@@ -63,7 +63,7 @@ Add a new filter word/expression.
 * `.filter add del "%pink flamingo%"` - Add "pink flamingo" (exact expression) to the auto-delete list.
 * `.filter a w %talk` - Shorthand. Add "%talk" to the warning list - this will match any words that start with "talk".
 
-## 6.2 rem (shorthand: r)
+## 6.3 rem (shorthand: r)
 
 Remove a new filter word/expression.
 
@@ -83,6 +83,21 @@ Remove a new filter word/expression.
 **Examples:**
 * `.filter rem del 5` - Removes the 5th rule in the auto-delete filter.
 * `.filter r w 3` - Shorthand. Removes the 3rd rule in the warning-only filter.
+
+## 6.4 switch (shorthand: s)
+Change the bot output channel for wordfilter warnings.
+
+Switches between the configured filter warning channel and the general bot output channel (#mods and #bot_output at time of writing).
+
+**Usage:**
+* `.filter switch`
+* `.filter s`
+
+**Arguments:** None
+
+**Ussers:** Moderators only
+
+**Channels:** Any
 
 
 # Versions before 1.3
