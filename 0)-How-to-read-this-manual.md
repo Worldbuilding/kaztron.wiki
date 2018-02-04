@@ -1,4 +1,4 @@
-Each command will be presented in the following format:
+Each command will be presented in the following format. The format and fields are described below.
 
 ## 1) Command name
 
@@ -20,5 +20,5 @@ A general description of what the command does.
 **Example:**
 * `.command subcommand potato 1 2`: An example of a command invocation and what it does.
 
-## Notes:
+## Notes
 * The prefix used by KazTron is **"."**
