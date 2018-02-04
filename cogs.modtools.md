@@ -53,7 +53,7 @@ For mod intervention, when discussions get off-topic.
 **Usage:** `.wb [index]`
         
 **Arguments:**
-* index: Optional. If specified, the index of the image to show. If not specified, a random image is shown.
+* index: Optional. If specified, the index of the image to show (starting at `0`). If not specified, a random image is shown.
 
 **Channels:** Any
 
