@@ -1,8 +1,8 @@
 Each command will be presented in the following format. The format and fields are described below.
 
-## 1) Command name
+## 1. Command name
 
-### 1.1) Sub-command name
+### 1.1. Sub-command name
 
 A general description of what the command does.
 
