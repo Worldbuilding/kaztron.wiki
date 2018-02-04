@@ -1,6 +1,11 @@
-# Introduction
+The **WordFilter** cog is intended to be used as a moderating tool to watch the server for the use of certain words, expressions or other strings. The bot has two separate lists of filter strings:
 
-The Word filter module is intended to be used as a moderating tool to watch the server for the use of certain words, expressions or other strings. The bot has two separate lists of strings to filter: for the `delete` list, the bot will auto-delete any messages matching words or expressions in the list and notify moderators in #bot_output or #mods (can be changed with a command), while for the `warn` list, the bot will simply notify moderators in #bot_output or #mods but not take action on the message.
+* `delete` list: Any messages that match will be auto-deleted, and moderators are notified.
+* `warn` list: Moderators are notified of the matching message, but no further action is taken.
+
+Moderator notifications are output to either #mods or #bot_output. The output can be changed between these two channels with the `.filter switch` command.
+
+## 1. Filter string syntax
 
 Filters are always case insensitive.
 
@@ -17,9 +22,13 @@ You can also refer to the table below to see examples of which method will catch
 
 # Version 1.3 and later
 
-For all these commands, you usually need to specify the filter type, either `del` (the auto-delete filter list) or `warn` (the warn-only filter list). You can also use the shorthand `w` or `d`.
+For all sub-commands except `.filter switch`, you usually need to specify the filter type, either `del` (the auto-delete filter list) or `warn` (the warn-only filter list). You can also use the shorthand `w` or `d`.
 
-## 6.1 list (shorthand: l)
+All sub-commands support single-letter shorthand.
+
+## 2. filter
+
+## 2.1 list (shorthand: l)
 
 Lists the current filters.
 
@@ -30,7 +39,7 @@ If `filter_type` is not given, lists all filters; otherwise, lists the specified
 * `.filter l [filter_type]`
 
 **Arguments**:
-* `filter_type`: Optional. One of `warn`, `del`, `w`, `d`
+* `filter_type`: Optional. One of [`warn`, `del`, `w`, `d`]
 
 **Users:** Moderators only
 
@@ -42,7 +51,7 @@ If `filter_type` is not given, lists all filters; otherwise, lists the specified
 * `.filter list del` - Shows auto-delete filter list.
 * `.filter l w` - Shows warn filter list (shorthand).
 
-## 6.2 add (shorthand: a)
+## 2.2 add (shorthand: a)
 
 Add a new filter word/expression.
 
@@ -63,7 +72,7 @@ Add a new filter word/expression.
 * `.filter add del "%pink flamingo%"` - Add "pink flamingo" (exact expression) to the auto-delete list.
 * `.filter a w %talk` - Shorthand. Add "%talk" to the warning list - this will match any words that start with "talk".
 
-## 6.3 rem (shorthand: r)
+## 3.3 rem (shorthand: r)
 
 Remove a new filter word/expression.
 
@@ -84,7 +93,8 @@ Remove a new filter word/expression.
 * `.filter rem del 5` - Removes the 5th rule in the auto-delete filter.
 * `.filter r w 3` - Shorthand. Removes the 3rd rule in the warning-only filter.
 
-## 6.4 switch (shorthand: s)
+## 4.4 switch (shorthand: s)
+
 Change the bot output channel for wordfilter warnings.
 
 Switches between the configured filter warning channel and the general bot output channel (#mods and #bot_output at time of writing).
