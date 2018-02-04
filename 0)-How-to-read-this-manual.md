@@ -6,7 +6,7 @@ Each command will be presented in the following format. The format and fields ar
 
 A general description of what the command does.
 
-**Usage:** The command name and its arguments. For example, `.command subcommand <argument1> [argument2 [argument 3]]`. Angle brackets `<arg>` indicates *required* arguments, square brackets `[arg]` indicates *optional* arguments. Never include the brackets when typing your arguments.
+**Usage:** `.command subcommand <argument1> [argument2 [argument 3]]` The command name and its arguments, as it would need to be typed. Angle brackets `<arg>` indicates *required* arguments, square brackets `[arg]` indicates *optional* arguments. Never include the brackets when typing your arguments.
 
 **Arguments:**
 * `argument1`: A list of arguments ...
