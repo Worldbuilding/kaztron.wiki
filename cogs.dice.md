@@ -21,7 +21,7 @@ Arguments:
 * `.rolls 3d6` - Roll three six-sided dice.
 
 
-## 2 rollf
+## 2. rollf
 
 Rolls four dice for the FATE tabletop roleplaying game system.
 
