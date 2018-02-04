@@ -30,6 +30,8 @@ This command undoes the `.up` command.
 
 Finds a Discord user from their ID.
 
+**Warning:** Note that this will highlight the user. You should probably only use this in mod-restricted channels like #bot_test to avoid disturbing people unnecessarily.
+
 **Usage:** `.finduser <user_id>`
 
 **Arguments:**
@@ -38,6 +40,9 @@ Finds a Discord user from their ID.
 **Channels:** Any
 
 **Usable by:** Moderators only
+
+**Example:**
+* `.finduser 1234567890` will find user 1234567890.
 
 # 4. wb
 
