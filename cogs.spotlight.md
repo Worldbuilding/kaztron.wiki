@@ -81,9 +81,9 @@ Select a spotlight application at random, and set it as the currently selected a
 **Usable by:** Moderators only
 
 
-### 1.6. set (shorthand: s)
+### 1.6. select (shorthand: s)
 
-Set a specific spotlight application as the currently selected application.
+Select a specific spotlight application, show it and set it as the currently selected application.
 
 **Usage:**
 * `.spotlight set <list_index>`
