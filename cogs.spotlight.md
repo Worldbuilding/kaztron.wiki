@@ -68,7 +68,7 @@ Show the currently selected application.
 
 ### 1.5. roll (shorthand: r)
 
-Select a spotlight application at random, and set it as the currently selected application.
+Select a spotlight application at random, and set it as the currently selected application. Only applications that are marked 'ready for Spotlight' will be selected.
 
 **Usage:**
 * `.spotlight roll`
