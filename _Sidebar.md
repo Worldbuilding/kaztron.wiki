@@ -3,11 +3,12 @@
 3. Modules and commands
    1. General
       1. [[Core|cogs.core]]
-      2. [[Welcome|cogs.welcome]]
-      4. [[Dice|cogs.dice]]
-      5. [[RoleManager|cogs.role_man]]
+      2. [[Dice|cogs.dice]]
+      3. [[RoleManager|cogs.role_man]]
+      4. [[Spotlight|cogs.spotlight]]
+      5. [[Welcome|cogs.welcome]]
    2. Mod tools
       1. [[ModTools|cogs.modtools]]
-      1. [[WordFilter|cogs.wordfilter]]
+      2. [[WordFilter|cogs.wordfilter]]
 5. [[Known issues]]
 6. [[Troubleshooting]]
