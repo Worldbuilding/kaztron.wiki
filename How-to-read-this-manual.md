@@ -15,7 +15,7 @@ A general description of what the command does.
 
 **Channels:** What channel(s) the command can be used in.
 
-**Usable By:** Which users can use the command.
+**Usable by:** Which users can use the command.
 
 **Example:**
 * `.command subcommand potato 1 2`: An example of a command invocation and what it does.
