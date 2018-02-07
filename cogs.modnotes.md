@@ -122,12 +122,12 @@ Set or remove alternative names a user is known under.
 Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC registered nicknames, `nick!username@hostname` masks for unregistered IRC users (or whatever format you prefer to communicate the relevant information, this is freeform).
 
 **Usage:**
-* `.notes alias <user> <new_name>`
+* `.notes alias <add|rem> <user> <alias>`
 
 **Arguments:**
 * `<add|rem>`: Required. Whether to add or remove the indicated alias.
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
-* `<new_name>`: Required. The alias to set for the user. Max 128 characters, no newlines.
+* `<alias>`: Required. The alias to set for the user. Max 128 characters, no newlines.
 
 **Channels:** Any
 
