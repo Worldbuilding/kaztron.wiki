@@ -93,7 +93,7 @@ This command searches the name and aliases fields.
 **Usable by:** Moderators only
 
 **Example:**
-* `.spotlight search Indium` - This command could, for example, match a user called "IndiumPhosphide".
+* `.notes search Indium` - This command could, for example, match a user called "IndiumPhosphide".
 
 
 ### 1.3. name
