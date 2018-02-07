@@ -1,0 +1,157 @@
+**This is an unreleased development specification for KazTron v1.3 and is subject to change.**
+
+The **ModNotes** cog implements the storage of records for use by moderators in the course of their duty, and as a tool of communication between moderators. It allows arbitrary text records to be recorded, alongside with the author and timestamp, associated to various community users.
+
+## 1. notes
+
+Access moderation records by user.
+
+**Usage:**
+* `.notes <user> [page]`
+
+**Arguments:**
+* `<user>`: Required. The user for whom to find moderation notes. This can be an `@mention`, a Discord ID (numerical only), or a KazTron ID (starts with `*`).
+* `[page]`: Optional. The page number to access, if there are more than 1 pages of notes. Default: 1.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes @User#1234`
+* `.notes @User#1234 3`
+
+
+### 1.1. add
+
+Add a new note.
+
+If the `<user>` is not already known in the database, an entry will be created, using their current nickname as the canonical name. There is no need to create the user in advance.
+
+**Usage:**
+* `.notes add <user> <type> [OPTIONS] <note_contents>`
+
+**Arguments:**
+* `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
+* `<type>`: Required. The type of record. One of:
+  * `note`: Generic note not falling under other categories.
+  * `good`: Noteworthy positive contributions to the community.
+  * `watch`: Moderation problems to watch out for.
+  * `int`: Moderator intervention events.
+  * `warn`: Formal warning issued.
+  * `temp`: Temporary ban issued.
+  * `perma`: Permanent ban issued.
+  * `appeal`: Formal appeal received.
+* `[OPTIONS]`: Optional. Options of the form:
+  * `timestamp="timespec"`: Sets the note's time (e.g. the time at which a note happened). Default is *now*.
+  * `expires="timespec"`: Sets when a note expires. This is purely documentation: for example, to take note of when a temp ban ends, or a permaban appeal is available, etc. Default is no expiration.
+  * The timespec is "smart". You can type a date and time (like "3 Dec 2017 5PM"), or relative times in natural language ("10 minutes ago", "in 2 days", "now"). Just make sure not to forget quotation marks.
+* `<note_contents>`: The remainder of the command message is stored as the note text.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes add @BlitheringIdiot#1234 perma Repeated plagiarism.` - This creates a record timestamped for right now, with no expiry date.
+* `.notes add @BlitheringIdiot#1234 temp expires="in 7 days" Insulting users, altercation with intervening mod.` - This creates a record timestamped for right now, that expires in 7 days.
+* `.notes add @CalmPerson#4187 good timestamp="2 hours ago" Cool-headed, helped keep the BlitheringIdiot plagiarism situation from exploding` - This creates a record for an event 2 hours ago.
+
+
+### 1.1. rem
+
+Remove an existing note.
+
+**Usage:**
+* `.notes rem <note_id>`
+
+**Arguments:**
+* `<note_id>`: Required. The ID of the note to remove. See [Section 1](#user-content-1-notes) for how to list notes and IDs.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes rem 122` - Removes note ID 122.
+
+
+### 1.3. search
+
+Search for users in the database.
+
+This command searches the name and aliases fields.
+
+**Usage:**
+* `.notes search <search_term>`
+
+**Arguments:**
+* `<search_term>`: Required. A substring to search for in the user database's name and aliases fields.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.spotlight search Indium` - This command could, for example, match a user called "IndiumPhosphide".
+
+
+### 1.3. name
+
+Set the canonical name by which a user is known. This replaces the previous name; to add aliases, see [Section 1.4](#user-content-1-4-alias).
+
+**Usage:**
+* `.notes name <user> <new_name>`
+
+**Arguments:**
+* `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
+* `<new_name>`: Required. The new canonical name to set for a user. Max 128 characters, no newlines.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes name @FireAlchemist#1234 Roy Mustang`
+
+
+### 1.4. alias
+
+Set or remove alternative names a user is known under.
+
+Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC registered nicknames, `nick!username@hostname` masks for unregistered IRC users (or whatever format you prefer to communicate the relevant information, this is freeform).
+
+**Usage:**
+* `.notes alias <user> <new_name>`
+
+**Arguments:**
+* `<add|rem>`: Required. Whether to add or remove the indicated alias.
+* `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
+* `<new_name>`: Required. The alias to set for the user. Max 128 characters, no newlines.
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes alias add @FireAlchemist#1234 The Flame Alchemist`
+
+
+### 1.5 link & unlink
+
+Set or remove an identity link between two users.
+
+An identity link considers both users as the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later - this is not an irreversible merge.
+
+**Usage:**
+* `.notes <link|unlink> <user1> <user2>`
+
+**Arguments:**
+* `<user1>` and `<user2>`: Required. The two users to link or unlink. See [Section 1](#user-content-1-notes).
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes link @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
