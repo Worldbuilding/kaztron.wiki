@@ -21,7 +21,7 @@ To leave the Spotlight Audience, use `.spotlight leave`.
 **Usable by:** Anyone
 
 
-### 1.2. part
+### 1.2. leave
 
 Leave the Spotlight Audience.  See `.help spotlight join` for more information.
 
