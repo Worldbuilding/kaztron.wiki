@@ -98,7 +98,7 @@ This command searches the name and aliases fields.
 
 ### 1.3. name
 
-Set the canonical name by which a user is known. This replaces the previous name; to add aliases, see [Section 1.4](#user-content-1-4-alias).
+Set the canonical name by which a user is known. This replaces the previous name; to add aliases, see [Section 1.4](#user-content-14-alias).
 
 **Usage:**
 * `.notes name <user> <new_name>`
