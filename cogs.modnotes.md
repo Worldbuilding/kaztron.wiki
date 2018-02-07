@@ -76,9 +76,9 @@ Remove an existing note.
 * `.notes rem 122` - Removes note ID 122.
 
 
-### 1.3. search
+### 1.3. usearch
 
-Search for users in the database.
+User search.
 
 This command searches the name and aliases fields.
 
