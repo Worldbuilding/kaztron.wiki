@@ -80,13 +80,14 @@ Remove an existing note.
 
 User search.
 
-This command searches the name and aliases fields.
+This command searches the name and aliases fields. 20 results are shown per page.
 
 **Usage:**
-* `.notes search <search_term>`
+* `.notes search <search_term> [page]`
 
 **Arguments:**
 * `<search_term>`: Required. A substring to search for in the user database's name and aliases fields.
+* `[page]`: Optional. The page to show, if multiple pages of results. Default: 1.
 
 **Channels:** Any
 
@@ -105,7 +106,7 @@ Set the canonical name by which a user is known. This replaces the previous name
 
 **Arguments:**
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
-* `<new_name>`: Required. The new canonical name to set for a user. Max 128 characters, no newlines.
+* `<new_name>`: Required. The new canonical name to set for a user. Max 32 characters, no newlines.
 
 **Channels:** Any
 
@@ -127,7 +128,7 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 **Arguments:**
 * `<add|rem>`: Required. Whether to add or remove the indicated alias.
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
-* `<alias>`: Required. The alias to set for the user. Max 128 characters, no newlines.
+* `<alias>`: Required. The alias to set for the user. Max 32 characters, no newlines.
 
 **Channels:** Any
 
