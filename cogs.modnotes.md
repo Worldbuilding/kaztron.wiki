@@ -140,15 +140,23 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 
 ### 1.5 link
 
-Set or remove an identity link between two users.
+Set, remove or show an identity link between two users.
 
-An identity link considers both users as the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later - this is not an irreversible merge.
+An identity link creates a group of users which are all considered to be the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later.
+
+#### 1.5.1 link add (shorthand: link a)
+
+Set an identity link between two users.
+
+If both users already have links to more users, the two linked groups are merged together. This is irreversible.
+
+See `.help link` for more information on linking.
 
 **Usage:**
-* `.notes link <add|rem> <user1> <user2>`
+* `.notes link add <user1> <user2>`
 
 **Arguments:**
-* `<user1>` and `<user2>`: Required. The two users to link or unlink. See [Section 1](#user-content-1-notes).
+* `<user1>` and `<user2>`: Required. The two users to link. See [Section 1](#user-content-1-notes).
 
 **Channels:** Any
 
@@ -156,3 +164,23 @@ An identity link considers both users as the same individual. The `.notes` comma
 
 **Example:**
 * `.notes link add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
+
+
+#### 1.5.1 link rem (shorthand: link r)
+
+Unlink a user from other linked users.
+
+See `.help link` for more information on linking.
+
+**Usage:**
+* `.notes link rem <user>`
+
+**Arguments:**
+* `<user>`: Required. The user to unlink. See [Section 1](#user-content-1-notes).
+
+**Channels:** Any
+
+**Usable by:** Moderators only
+
+**Example:**
+* `.notes link rem @FireAlchemist#1234`
