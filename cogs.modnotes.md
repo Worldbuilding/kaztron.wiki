@@ -138,14 +138,14 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 * `.notes alias add @FireAlchemist#1234 The Flame Alchemist`
 
 
-### 1.5 link & unlink
+### 1.5 link
 
 Set or remove an identity link between two users.
 
 An identity link considers both users as the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later - this is not an irreversible merge.
 
 **Usage:**
-* `.notes <link|unlink> <user1> <user2>`
+* `.notes link <add|rem> <user1> <user2>`
 
 **Arguments:**
 * `<user1>` and `<user2>`: Required. The two users to link or unlink. See [Section 1](#user-content-1-notes).
