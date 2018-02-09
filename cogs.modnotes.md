@@ -155,4 +155,4 @@ An identity link considers both users as the same individual. The `.notes` comma
 **Usable by:** Moderators only
 
 **Example:**
-* `.notes link @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
+* `.notes link add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
