@@ -140,7 +140,7 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 
 ### 1.5 link
 
-Set, remove or show an identity link between two users.
+Set or remove an identity link between two users.
 
 An identity link creates a group of users which are all considered to be the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later.
 
