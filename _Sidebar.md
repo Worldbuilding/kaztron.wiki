@@ -8,7 +8,8 @@
       4. [[Spotlight|cogs.spotlight]]
       5. [[Welcome|cogs.welcome]]
    2. Mod tools
-      1. [[ModTools|cogs.modtools]]
-      2. [[WordFilter|cogs.wordfilter]]
+      1. [[ModNotes|cogs.modnotes]] (draft)
+      2. [[ModTools|cogs.modtools]]
+      3. [[WordFilter|cogs.wordfilter]]
 5. [[Known issues]]
 6. [[Troubleshooting]]
