@@ -26,13 +26,13 @@ This command undoes the `.up` command.
 
 **Usable by:** Moderators only
 
-# 3. finduser
+# 3. whois
 
 Finds a Discord user from their ID.
 
 **Warning:** Note that this will highlight the user. You should probably only use this in mod-restricted channels like #bot_test to avoid disturbing people unnecessarily.
 
-**Usage:** `.finduser <user_id>`
+**Usage:** `.whois <user_id>`
 
 **Arguments:**
 * `user_id`: The ID number of the user.
