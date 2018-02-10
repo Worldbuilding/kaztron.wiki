@@ -37,7 +37,7 @@ Finds a Discord user from their ID.
 **Arguments:**
 * `user_id`: The ID number of the user.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
