@@ -13,7 +13,7 @@ Access moderation records by user.
 * `<user>`: Required. The user for whom to find moderation notes. This can be an `@mention`, a Discord ID (numerical only), or a KazTron ID (starts with `*`).
 * `[page]`: Optional. The page number to access, if there are more than 1 pages of notes. Default: 1.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -48,7 +48,7 @@ If the `<user>` is not already known in the database, an entry will be created, 
   * The timespec is "smart". You can type a date and time (like "3 Dec 2017 5PM"), or relative times in natural language ("10 minutes ago", "in 2 days", "now"). Just make sure not to forget quotation marks.
 * `<note_contents>`: The remainder of the command message is stored as the note text.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -68,7 +68,7 @@ Remove an existing note.
 **Arguments:**
 * `<note_id>`: Required. The ID of the note to remove. See [Section 1](#user-content-1-notes) for how to list notes and IDs.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -89,7 +89,7 @@ This command searches the name and aliases fields. 20 results are shown per page
 * `<search_term>`: Required. A substring to search for in the user database's name and aliases fields.
 * `[page]`: Optional. The page to show, if multiple pages of results. Default: 1.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -108,7 +108,7 @@ Set the canonical name by which a user is known. This replaces the previous name
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
 * `<new_name>`: Required. The new canonical name to set for a user. Max 32 characters, no newlines.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -130,7 +130,7 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
 * `<alias>`: Required. The alias to set for the user. Max 32 characters, no newlines.
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -158,7 +158,7 @@ See `.help link` for more information on linking.
 **Arguments:**
 * `<user1>` and `<user2>`: Required. The two users to link. See [Section 1](#user-content-1-notes).
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
@@ -178,7 +178,7 @@ See `.help link` for more information on linking.
 **Arguments:**
 * `<user>`: Required. The user to unlink. See [Section 1](#user-content-1-notes).
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Usable by:** Moderators only
 
