@@ -43,7 +43,7 @@ If `filter_type` is not given, lists all filters; otherwise, lists the specified
 
 **Users:** Moderators only
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Examples:**
 * `.filter list` - Shows both auto-warn and auto-delete lists.
@@ -65,7 +65,7 @@ Add a new filter word/expression.
 
 **Users:** Moderators only
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Examples:**
 * `.filter add warn %word%` - Adds "word" (as an exact word match) to the auto-warning list.
@@ -87,7 +87,7 @@ Remove a new filter word/expression.
 
 **Users:** Moderators only
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 **Examples:**
 * `.filter rem del 5` - Removes the 5th rule in the auto-delete filter.
@@ -107,7 +107,7 @@ Switches between the configured filter warning channel and the general bot outpu
 
 **Ussers:** Moderators only
 
-**Channels:** Any
+**Channels:** Mod and bot channels only
 
 
 # Versions before 1.3
