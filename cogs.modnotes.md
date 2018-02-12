@@ -13,7 +13,7 @@ Access moderation records by user.
 * `<user>`: Required. The user for whom to find moderation notes. This can be an `@mention`, a Discord ID (numerical only), or a KazTron ID (starts with `*`).
 * `[page]`: Optional. The page number to access, if there are more than 1 pages of notes. Default: 1.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -48,7 +48,7 @@ If the `<user>` is not already known in the database, an entry will be created, 
   * The timespec is "smart". You can type a date and time (like "3 Dec 2017 5PM"), or relative times in natural language ("10 minutes ago", "in 2 days", "now"). Just make sure not to forget quotation marks.
 * `<note_contents>`: The remainder of the command message is stored as the note text.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -58,9 +58,11 @@ If the `<user>` is not already known in the database, an entry will be created, 
 * `.notes add @CalmPerson#4187 good timestamp="2 hours ago" Cool-headed, helped keep the BlitheringIdiot plagiarism situation from exploding` - This creates a record for an event 2 hours ago.
 
 
-### 1.1. rem
+### 1.2. rem
 
 Remove an existing note.
+
+To prevent accidental data deletion, the removed note can be viewed and restored by admin users.
 
 **Usage:**
 * `.notes rem <note_id>`
@@ -68,7 +70,7 @@ Remove an existing note.
 **Arguments:**
 * `<note_id>`: Required. The ID of the note to remove. See [Section 1](#user-content-1-notes) for how to list notes and IDs.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -76,7 +78,52 @@ Remove an existing note.
 * `.notes rem 122` - Removes note ID 122.
 
 
-### 1.3. usearch
+### 1.3. removed
+
+Show all deleted notes, optionally filtered by a user.
+
+**Usage:**
+* `.notes removed [user]`
+
+**Arguments:**
+* `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
+
+**Channels:** Admin channels, PM
+
+**Usable by:** Administrators only
+
+
+### 1.3. restore
+
+Restore a removed note.
+
+**Usage:**
+* `.notes restore <note_id>`
+
+**Arguments:**
+* `<note_id>`: Required. The ID of a previously removed note to restore. Use `.notes removed` to list removed notes.
+
+**Channels:** Mod and bot channels, PM
+
+**Usable by:** Administrators only
+
+
+### 1.4. purge
+
+Permanently destroy a removed note.
+
+**Usage:**
+* `.notes purge <note_id>`
+
+**Arguments:**
+* `<note_id>`: Required. The ID of a previously removed note to purge. Use `.notes removed` to list removed notes.
+
+**Channels:** Mod and bot channels, PM
+
+**Usable by:** Administrators only
+
+
+### 1.5. usearch
 
 User search.
 
@@ -89,7 +136,7 @@ This command searches the name and aliases fields. 20 results are shown per page
 * `<search_term>`: Required. A substring to search for in the user database's name and aliases fields.
 * `[page]`: Optional. The page to show, if multiple pages of results. Default: 1.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -97,7 +144,7 @@ This command searches the name and aliases fields. 20 results are shown per page
 * `.notes search Indium` - This command could, for example, match a user called "IndiumPhosphide".
 
 
-### 1.3. name
+### 1.6. name
 
 Set the canonical name by which a user is known. This replaces the previous name; to add aliases, see [Section 1.4](#user-content-14-alias).
 
@@ -108,7 +155,7 @@ Set the canonical name by which a user is known. This replaces the previous name
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
 * `<new_name>`: Required. The new canonical name to set for a user. Max 32 characters, no newlines.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -116,7 +163,7 @@ Set the canonical name by which a user is known. This replaces the previous name
 * `.notes name @FireAlchemist#1234 Roy Mustang`
 
 
-### 1.4. alias
+### 1.7. alias
 
 Set or remove alternative names a user is known under.
 
@@ -130,7 +177,7 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
 * `<alias>`: Required. The alias to set for the user. Max 32 characters, no newlines.
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -138,13 +185,13 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 * `.notes alias add @FireAlchemist#1234 The Flame Alchemist`
 
 
-### 1.5 link
+### 1.8. link
 
 Set or remove an identity link between two users.
 
 An identity link creates a group of users which are all considered to be the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later.
 
-#### 1.5.1 link add (shorthand: link a)
+#### 1.8.1. link add (shorthand: link a)
 
 Set an identity link between two users.
 
@@ -158,7 +205,7 @@ See `.help link` for more information on linking.
 **Arguments:**
 * `<user1>` and `<user2>`: Required. The two users to link. See [Section 1](#user-content-1-notes).
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
@@ -166,7 +213,7 @@ See `.help link` for more information on linking.
 * `.notes link add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
 
 
-#### 1.5.1 link rem (shorthand: link r)
+#### 1.8.2. link rem (shorthand: link r)
 
 Unlink a user from other linked users.
 
@@ -178,7 +225,7 @@ See `.help link` for more information on linking.
 **Arguments:**
 * `<user>`: Required. The user to unlink. See [Section 1](#user-content-1-notes).
 
-**Channels:** Mod and bot channels only
+**Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
