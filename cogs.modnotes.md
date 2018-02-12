@@ -83,10 +83,11 @@ To prevent accidental data deletion, the removed note can be viewed and restored
 Show all removed notes, optionally filtered by a user.
 
 **Usage:**
-* `.notes removed [user]`
+* `.notes removed <user> [page]`
 
 **Arguments:**
-* `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
+* `<user>`: Required. The user to filter by, or `all`. See [Section 1](#user-content-1-notes).
+* * page: Optional[int]. The page number to access, if there are more than 1 pages of notes. Default: 1.
 
 **Channels:** Admin channels, PM
 
