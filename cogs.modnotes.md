@@ -45,8 +45,8 @@ If the `<user>` is not already known in the database, an entry will be created, 
   * `perma`: Permanent ban issued.
   * `appeal`: Formal appeal received.
 * `[OPTIONS]`: Optional. Options of the form:
-  * `timestamp="timespec"`: Sets the note's time (e.g. the time at which a note happened). Default is *now*.
-  * `expires="timespec"`: Sets when a note expires. This is purely documentation: for example, to take note of when a temp ban ends, or a permaban appeal is available, etc. Default is no expiration.
+  * `timestamp="timespec"`: Sets the note's time (e.g. the time at which a note happened). Default is "now". Instead of `timestamp`, you can also use the synonyms `starts`, `start` or `time`.
+  * `expires="timespec"`: Sets when a note expires. This is purely documentation: for example, to take note of when a temp ban ends, or a permaban appeal is available, etc. Default is no expiration. Instead of `expires`, you can also use the synonyms `expire`, `ends` or `end`.
   * The timespec is "smart". You can type a date and time (like "3 Dec 2017 5PM"), or relative times in natural language ("10 minutes ago", "in 2 days", "now"). Just make sure not to forget quotation marks.
 * `<note_contents>`: The remainder of the command message is stored as the note text.
 
