@@ -1,4 +1,4 @@
-**This is an unreleased development specification for KazTron v1.3 and is subject to change.**
+**This is an unreleased development specification for KazTron v1.3 and is subject to change. It is current as of v1.3b1.**
 
 The **ModNotes** cog implements the storage of records for use by moderators in the course of their duty, and as a tool of communication between moderators. It allows arbitrary text records to be recorded, alongside with the author and timestamp, associated to various community users.
 
@@ -126,14 +126,14 @@ Permanently destroy a removed note.
 **Usable by:** Administrators only
 
 
-### 1.5. usearch
+### 1.5. finduser
 
 User search.
 
 This command searches the name and aliases fields. 20 results are shown per page.
 
 **Usage:**
-* `.notes search <search_term> [page]`
+* `.notes finduser <search_term> [page]`
 
 **Arguments:**
 * `<search_term>`: Required. A substring to search for in the user database's name and aliases fields.
@@ -144,7 +144,7 @@ This command searches the name and aliases fields. 20 results are shown per page
 **Usable by:** Moderators only
 
 **Example:**
-* `.notes search Indium` - This command could, for example, match a user called "IndiumPhosphide".
+* `.notes finduser Indium` - This command could, for example, match a user called "IndiumPhosphide".
 
 
 ### 1.6. name
