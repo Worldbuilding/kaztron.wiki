@@ -188,42 +188,45 @@ Suggested usage: `/u/RedditUsername` for Reddit usernames, `R:Nickname` for IRC 
 * `.notes alias add @FireAlchemist#1234 The Flame Alchemist`
 
 
-### 1.8. link
+### 1.8. group
 
-Set or remove an identity link between two users.
+Group and ungroup users together.
 
-An identity link creates a group of users which are all considered to be the same individual. The `.notes` command will show the user info and records for both simultaneously, if one of them is looked up. The users remain separate and can be unlinked later.
+An identity group identifies users which are all considered to be the same
+individual. The .notes command will show the user info and records for both simultaneously,
+if one of them is looked up. The users remain separate and can be removed from the group
+later.
 
-#### 1.8.1. link add (shorthand: link a)
+#### 1.8.1. group add (shorthand: group a)
 
-Set an identity link between two users.
+Group users together.
+        
+If one user is not in a group, that user is added to the other user's group. If both users are in separate groups, both groups are merged. This is irreversible.
 
-If both users already have links to more users, the two linked groups are merged together. This is irreversible.
-
-See `.help link` for more information on linking.
+See [1.8 group](#18-group) for more information on grouping.
 
 **Usage:**
-* `.notes link add <user1> <user2>`
+* `.notes group add <user1> <user2>`
 
 **Arguments:**
-* `<user1>` and `<user2>`: Required. The two users to link. See [Section 1](#user-content-1-notes).
+* `<user1>` and `<user2>`: Required. The two users to group together. See [Section 1](#user-content-1-notes).
 
 **Channels:** Mod and bot channels, PM
 
 **Usable by:** Moderators only
 
 **Example:**
-* `.notes link add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
+* `.notes group add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
 
 
 #### 1.8.2. link rem (shorthand: link r)
 
-Unlink a user from other linked users.
+Remove a user from the group.
 
-See `.help link` for more information on linking.
+See `.help group` for more information on grouping.
 
 **Usage:**
-* `.notes link rem <user>`
+* `.notes group rem <user>`
 
 **Arguments:**
 * `<user>`: Required. The user to unlink. See [Section 1](#user-content-1-notes).
@@ -233,4 +236,4 @@ See `.help link` for more information on linking.
 **Usable by:** Moderators only
 
 **Example:**
-* `.notes link rem @FireAlchemist#1234`
+* `.notes group rem @FireAlchemist#1234`
