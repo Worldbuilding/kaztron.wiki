@@ -80,7 +80,7 @@ To prevent accidental data deletion, the removed note can be viewed and restored
 
 ### 1.3. removed
 
-Show all deleted notes, optionally filtered by a user.
+Show all removed notes, optionally filtered by a user.
 
 **Usage:**
 * `.notes removed [user]`
