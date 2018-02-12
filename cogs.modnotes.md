@@ -6,6 +6,8 @@ The **ModNotes** cog implements the storage of records for use by moderators in 
 
 Access moderation records by user.
 
+10 notes are shown per page. This limitation is partially to limit the number of messages needed to show one page (typically 2 messages now) due to Discord message size limits. This, in turn, prevents it from hitting a rate limit too easily. It is unlikely to be increased.
+
 **Usage:**
 * `.notes <user> [page]`
 
