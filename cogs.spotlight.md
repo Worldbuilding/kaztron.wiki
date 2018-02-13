@@ -102,7 +102,7 @@ Select a specific spotlight application, show it and set it as the currently sel
 
 ### 1.7. showcase
 
-Publicly announce the currently selected application in the Spotlight channel.
+Publicly announce the currently selected application in the Spotlight channel, and switch the Spotlight Host role to the application's owner (if valid).
 
 **Usage:** `.spotlight showcase`
 
