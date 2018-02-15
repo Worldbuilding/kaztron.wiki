@@ -113,14 +113,14 @@ Report your wordcount at the end of the sprint.
 **Usage:** `.w c <wordcount>`
 
 **Arguments:**
-* `<wordcount>`: Required. Your final wordcount at the end of the sprint. 
+* `<wordcount>`: Required. Your final wordcount at the end of the sprint. The bot will automatically calculate your total words written during the sprint.
 
 **Channels:** #writing only
 
 **Usable by:** Everyone
 
 **Example:**
-* `.w c 12888` - Report that your wordcount at the end of the sprint is 12888. The bot will automatically calculate your total words written during the sprint.
+* `.w c 12888` - Report that your wordcount at the end of the sprint is 12888.
 
 ### 1.6. follow
 
