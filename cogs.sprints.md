@@ -53,7 +53,7 @@ You cannot use this command if a sprint is currently running. In this case, join
 * `.w start 15` - Create a 15-minute sprint, starting in 5 minutes.
 * `.w start 25 1` - Create a 25-minute sprint, starting in 1 minute.
 
-### 1.2. stop (shorthand: x)
+### 1.3. stop (shorthand: x)
 
 Cancel the current sprint.
 
@@ -68,7 +68,7 @@ This can only be done by the creator of the sprint or moderators, and only if a 
 
 **Usable by:** Everyone (will only function for the creator of the sprint and moderators)
 
-### 1.3. join (shorthand: j)
+### 1.4. join (shorthand: j)
 
 Join a sprint and set your initial wordcount.
 
@@ -88,7 +88,7 @@ This will only work if a sprint is ongoing or has been created with `.w start`.
 **Example:**
 * `.w join 12044` - Join the sprint with an initial wordcount of 12,044 words.
 
-### 1.4. leave (shorthand: l)
+### 1.5. leave (shorthand: l)
 
 Leave a sprint you previously joined.
 
@@ -106,7 +106,7 @@ You should normally only need to use this if you realise you can't stay for the 
 **Example:**
 * `.w leave`
 
-### 1.5. wordcount (shorthand: c)
+### 1.6. wordcount (shorthand: c)
 
 Report your wordcount at the end of the sprint.
 
@@ -122,7 +122,7 @@ Report your wordcount at the end of the sprint.
 **Example:**
 * `.w c 12888` - Report that your wordcount at the end of the sprint is 12888.
 
-### 1.6. follow
+### 1.7. follow
 
 Get notified when sprints are happening.
 
@@ -135,7 +135,7 @@ Get notified when sprints are happening.
 
 **Usable by:** Everyone
 
-### 1.7. unfollow
+### 1.8. unfollow
 
 Stop getting notifications about sprints, unless you've already joined that sprint.
 
@@ -148,7 +148,7 @@ Stop getting notifications about sprints, unless you've already joined that spri
 
 **Usable by:** Everyone
 
-### 1.8 leader
+### 1.9. leader
 
 Show the leaderboards.
 
@@ -157,6 +157,19 @@ Show the leaderboards.
 **Arguments:**
 * None
 
-**Channels:** All channels
+**Channels:** #writing only
+
+**Usable by:** Everyone
+
+### 1.10. stats
+
+Show stats, either global or per-user.
+
+**Usage:** `.w stats [@user_mention]`
+
+**Arguments:**
+* `[@user_mention]`: Optional. An @mention of the user to lookup. If not specified, shows global stats.
+
+**Channels:** #writing only
 
 **Usable by:** Everyone
