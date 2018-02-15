@@ -7,6 +7,7 @@
       3. [[RoleManager|cogs.role_man]]
       4. [[Spotlight|cogs.spotlight]]
       5. [[Welcome|cogs.welcome]]
+      6. [[Writing Sprints|cogs.sprint]] (draft)
    2. Mod tools
       1. [[ModNotes|cogs.modnotes]] (draft)
       2. [[ModTools|cogs.modtools]]
