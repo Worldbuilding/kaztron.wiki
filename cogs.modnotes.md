@@ -1,4 +1,4 @@
-**This is an unreleased development specification for KazTron v1.3 and is subject to change. It is current as of v1.3b1.**
+**This is an unreleased development specification for KazTron v1.3 and is subject to change. It is current as of v1.3b2.**
 
 The **ModNotes** cog implements the storage of records for use by moderators in the course of their duty, and as a tool of communication between moderators. It allows arbitrary text records to be recorded, alongside with the author and timestamp, associated to various community users.
 
