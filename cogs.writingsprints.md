@@ -108,7 +108,7 @@ You should normally only need to use this if you realise you can't stay for the 
 
 ### 1.5. wordcount (shorthand: c)
 
-Report your wordcount during or at the end of the sprint.
+Report your wordcount at the end of the sprint.
 
 **Usage:** `.w c <wordcount>`
 
