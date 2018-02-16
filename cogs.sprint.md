@@ -168,7 +168,7 @@ Show stats, either global or per-user.
 **Usage:** `.w stats [@user_mention]`
 
 **Arguments:**
-* `[@user_mention]`: Optional. An @mention of the user to lookup. If not specified, shows global stats.
+* `[@user_mention]`: Optional. An @mention of the user to look up. If not specified, shows global stats.
 
 **Channels:** #writing only
 
