@@ -24,7 +24,7 @@ Access moderation records by user.
 * `.notes @User#1234 3`
 
 
-### 1.1. add
+### 1.1. add (shorthand: a)
 
 Add a new note.
 
@@ -32,6 +32,7 @@ If the `<user>` is not already known in the database, an entry will be created, 
 
 **Usage:**
 * `.notes add <user> <type> [OPTIONS] <note_contents>`
+* `.notes a <user> <type> [OPTIONS] <note_contents>`
 
 **Arguments:**
 * `<user>`: Required. The user to whom the note applies. See [Section 1](#user-content-1-notes).
@@ -58,9 +59,10 @@ If the `<user>` is not already known in the database, an entry will be created, 
 * `.notes add @BlitheringIdiot#1234 perma Repeated plagiarism.` - This creates a record timestamped for right now, with no expiry date.
 * `.notes add @BlitheringIdiot#1234 temp expires="in 7 days" Insulting users, altercation with intervening mod.` - This creates a record timestamped for right now, that expires in 7 days.
 * `.notes add @CalmPerson#4187 good timestamp="2 hours ago" Cool-headed, helped keep the BlitheringIdiot plagiarism situation from exploding` - This creates a record for an event 2 hours ago.
+* `.notes a @BlitheringIdiot#1234 temp Drive-by advertising` - Uses the `a` shorthand for this command.
 
 
-### 1.2. rem
+### 1.2. rem (shorthand: r; alias: remove)
 
 Remove an existing note.
 
@@ -68,6 +70,7 @@ To prevent accidental data deletion, the removed note can be viewed and restored
 
 **Usage:**
 * `.notes rem <note_id>`
+* `.notes r <note_id>`
 
 **Arguments:**
 * `<note_id>`: Required. The ID of the note to remove. See [Section 1](#user-content-1-notes) for how to list notes and IDs.
@@ -78,6 +81,7 @@ To prevent accidental data deletion, the removed note can be viewed and restored
 
 **Example:**
 * `.notes rem 122` - Removes note ID 122.
+* `.notes r 124` - Removes note ID 124. Uses the `r` shorthand command.
 
 
 ### 1.3. removed
@@ -219,7 +223,7 @@ See [1.8 group](#18-group) for more information on grouping.
 * `.notes group add @FireAlchemist#1234 @TinyMiniskirtEnthusiast#4444`
 
 
-#### 1.8.2. link rem (shorthand: link r)
+#### 1.8.2. group rem (shorthand: group r; alias: group remove)
 
 Remove a user from the group.
 
