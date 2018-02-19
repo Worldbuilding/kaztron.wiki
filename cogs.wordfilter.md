@@ -74,12 +74,36 @@ Add a new filter word/expression.
 
 ## 3.3 rem (shorthand: r)
 
-Remove a new filter word/expression.
+**Note: For v1.3b2 and earlier, the behaviour for the `rem` command (aliases `r` and `remove`) was as described under [rid](#user-content-34-rid).**
+
+Remove a filter word/expression by word.
 
 **Usage**:
-* `.filter rem [filter_type] [index]`
-* `.filter remove [filter_type] [index]`
-* `.filter r [filter_type] [index]`
+* `.filter rem [filter_type] [word]`
+* `.filter r [filter_type] [word]`
+* `.filter remove [filter_type] [word]`
+
+**Arguments**:
+* `filter_type`: One of `warn`, `del`, `w`, `d`
+* `word`: The word or expression to remove from the filter list. **If it has spaces, use quotation marks.**
+
+**Users:** Moderators only
+
+**Channels:** Mod and bot channels only
+
+**Examples:**
+* `.filter rem warn %word%` - Remove "%word%" from the auto-warning list.
+* `.filter rem del "%pink flamingo%"` - Remove "%pink flamingo%" from the auto-delete list.
+
+
+## 3.4 rnum
+
+**Note: For v1.3b2 and earlier, this command was named `rem` (aliases `r` and `remove`) - see [rem](#user-content-33-rem-shorthand-r). The command name `rnum` did not exist.**
+
+Remove a filter word/expression by list index.
+
+**Usage**:
+* `.filter rid [filter_type] [index]`
 
 **Arguments**:
 * `filter_type`: One of `warn`, `del`, `w`, `d`
@@ -93,7 +117,7 @@ Remove a new filter word/expression.
 * `.filter rem del 5` - Removes the 5th rule in the auto-delete filter.
 * `.filter r w 3` - Shorthand. Removes the 3rd rule in the warning-only filter.
 
-## 4.4 switch (shorthand: s)
+## 3.5 switch (shorthand: s)
 
 Change the bot output channel for wordfilter warnings.
 
