@@ -74,7 +74,7 @@ Add a new filter word/expression.
 
 ## 3.3 rem (shorthand: r)
 
-**Note: For v1.3b2 and earlier, the behaviour for the `rem` command (aliases `r` and `remove`) was as described under [rid](#user-content-34-rid).**
+**Note: For v1.3b2 and earlier, the behaviour for the `rem` command (aliases `r` and `remove`) was as described under [rnum](#user-content-34-rnum).**
 
 Remove a filter word/expression by word.
 
