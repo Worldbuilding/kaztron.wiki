@@ -191,7 +191,9 @@ Set the next spotlight in the queue as the currently selected spotlight, and rem
 
 #### 1.8.3 rem (shorthand: r)
 
-Remove a spotlight application from the queue. This will either remove the last spotlight in the queue, or the specified spotlight.
+Remove a spotlight application from the queue.
+
+Removes by QUEUE INDEX, not by spotlight number. If no queue index is passed, removes the last item in the queue.
 
 **Usage:**
 * `.spotlight queue rem [queue_index]`
